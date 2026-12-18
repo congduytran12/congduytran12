@@ -25,11 +25,18 @@ A Pygame chess game that runs on desktop and in the browser.
 `Python` `Pygame` `WebAssembly` `Supabase` `Vercel`
  
 ### 🧬 [Drug-Target Interaction Prediction](https://github.com/congduytran12/Drug-Target-Interaction-Prediction)
-A web app and REST API that predicts binding affinity between drugs and protein targets.
-- Transformer drug encoder and CNN protein encoder trained on BindingDB
-- Evaluated on random and cold splits against simple baselines, with limitations documented
+A web app and REST API that predicts binding affinity (pKd) between drugs and protein targets.
+- MLP on Morgan fingerprints and protein k-mer frequencies, trained on BindingDB: RMSE 0.65 on a random split, against 0.82 for the DeepPurpose model it replaced
+- Results over 5 seeds (mean ± sd) on random, cold-drug and cold-target splits, so the gain on unseen drugs and proteins is shown to be small; handles the 47% of labels censored at pKd 5
  
-`PyTorch` `DeepPurpose` `Flask` `Docker`
+`PyTorch` `RDKit` `Flask` `Docker`
+ 
+### 📨 [Spam-Detection](https://github.com/congduytran12/Spam-Detection) · [Live demo](https://huggingface.co/spaces/congduytran12/spam-detector)
+Fine-tuned RoBERTa that flags spam in SMS, Telegram and email text.
+- 99.06% accuracy and 98.75% F1 on a deduplicated test set of 5,443 messages (TF-IDF + logistic regression: 96.90% and 95.85%)
+- Gradio demo on Hugging Face Spaces; training on Google Colab
+ 
+`PyTorch` `Transformers` `Gradio` `Hugging Face`
  
 ### 💬 [Chatbot-Langchain](https://github.com/congduytran12/Chatbot-Langchain)
 Five chatbots, including document Q&A (RAG), website Q&A and a web-searching agent.
@@ -38,8 +45,8 @@ Five chatbots, including document Q&A (RAG), website Q&A and a web-searching age
 `LangChain` `Streamlit` `Ollama` `Docker` `pytest`
  
 ### 🛡️ More
-- [Adversarial-Training-Demo](https://github.com/congduytran12/Adversarial-Training-Demo): a Gradio demo of adversarial training
-- [Spam-Detection](https://github.com/congduytran12/Spam-Detection): spam classification in Jupyter
+- [Salary-Prediction-Deployment](https://github.com/congduytran12/Salary-Prediction-Deployment): Streamlit app that estimates a developer salary and a likely range, from the Stack Overflow survey 2011-2026
+- [Adversarial-Training-Demo](https://github.com/congduytran12/Adversarial-Training-Demo): a Gradio demo of adversarial training; a standard model falls to 0% accuracy under APGD at eps 8/255, robust models keep 73.5-77% under the worst of three attacks (200 CIFAR-10 images)
  
 ## Tech stack
  
@@ -55,6 +62,7 @@ Five chatbots, including document Q&A (RAG), website Q&A and a web-searching age
  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
  
 **Apps & deployment**
