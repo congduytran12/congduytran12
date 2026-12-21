@@ -24,14 +24,14 @@ A Pygame chess game that runs on desktop and in the browser.
  
 `Python` `Pygame` `WebAssembly` `Supabase` `Vercel`
  
-### 🧬 [Drug-Target Interaction Prediction](https://github.com/congduytran12/Drug-Target-Interaction-Prediction)
+### 🧬 [Drug-Target Interaction Prediction](https://github.com/congduytran12/Drug-Target-Interaction-Prediction) · [Live demo](https://huggingface.co/spaces/congduytran12/ml-demos)
 A web app and REST API that predicts binding affinity (pKd) between drugs and protein targets.
 - MLP on Morgan fingerprints and protein k-mer frequencies, trained on BindingDB: RMSE 0.65 on a random split, against 0.82 for the DeepPurpose model it replaced
 - Results over 5 seeds (mean ± sd) on random, cold-drug and cold-target splits, so the gain on unseen drugs and proteins is shown to be small; handles the 47% of labels censored at pKd 5
  
 `PyTorch` `RDKit` `Flask` `Docker`
  
-### 📨 [Spam-Detection](https://github.com/congduytran12/Spam-Detection) · [Live demo](https://huggingface.co/spaces/congduytran12/spam-detector)
+### 📨 [Spam-Detection](https://github.com/congduytran12/Spam-Detection) · [Live demo](https://huggingface.co/spaces/congduytran12/ml-demos)
 Fine-tuned RoBERTa that flags spam in SMS, Telegram and email text.
 - 99.06% accuracy and 98.75% F1 on a deduplicated test set of 5,443 messages (TF-IDF + logistic regression: 96.90% and 95.85%)
 - Gradio demo on Hugging Face Spaces; training on Google Colab
@@ -46,7 +46,7 @@ Five chatbots, including document Q&A (RAG), website Q&A and a web-searching age
  
 ### 🛡️ More
 - [Salary-Prediction-Deployment](https://github.com/congduytran12/Salary-Prediction-Deployment) ([live](https://congduytran12-salary-prediction.streamlit.app)): Streamlit app that estimates a developer salary and a likely range, from the Stack Overflow survey 2011-2026
-- [Adversarial-Training-Demo](https://github.com/congduytran12/Adversarial-Training-Demo) ([live](https://huggingface.co/spaces/congduytran12/adversarial-training-demo)): a Gradio demo of adversarial training; a standard model falls to 0% accuracy under APGD at eps 8/255, robust models keep 73.5-77% under the worst of three attacks (200 CIFAR-10 images)
+- [Adversarial-Training-Demo](https://github.com/congduytran12/Adversarial-Training-Demo) ([live](https://huggingface.co/spaces/congduytran12/ml-demos)): a Gradio demo of adversarial training; a standard model falls to 0% accuracy under APGD at eps 8/255, robust models keep 73.5-77% under the worst of three attacks (200 CIFAR-10 images)
  
 ## Tech stack
  
