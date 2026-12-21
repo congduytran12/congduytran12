@@ -38,15 +38,15 @@ Fine-tuned RoBERTa that flags spam in SMS, Telegram and email text.
  
 `PyTorch` `Transformers` `Gradio` `Hugging Face`
  
-### 💬 [Chatbot-Langchain](https://github.com/congduytran12/Chatbot-Langchain)
+### 💬 [Chatbot-Langchain](https://github.com/congduytran12/Chatbot-Langchain) · [Live demo](https://congduytran12-langchain-chatbots.streamlit.app)
 Five chatbots, including document Q&A (RAG), website Q&A and a web-searching agent.
-- Runs on local models through Ollama or hosted models through Groq
+- Runs on local models through Ollama or hosted models through Groq (the live demo uses your own free Groq key)
  
 `LangChain` `Streamlit` `Ollama` `Docker` `pytest`
  
 ### 🛡️ More
-- [Salary-Prediction-Deployment](https://github.com/congduytran12/Salary-Prediction-Deployment): Streamlit app that estimates a developer salary and a likely range, from the Stack Overflow survey 2011-2026
-- [Adversarial-Training-Demo](https://github.com/congduytran12/Adversarial-Training-Demo): a Gradio demo of adversarial training; a standard model falls to 0% accuracy under APGD at eps 8/255, robust models keep 73.5-77% under the worst of three attacks (200 CIFAR-10 images)
+- [Salary-Prediction-Deployment](https://github.com/congduytran12/Salary-Prediction-Deployment) ([live](https://congduytran12-salary-prediction.streamlit.app)): Streamlit app that estimates a developer salary and a likely range, from the Stack Overflow survey 2011-2026
+- [Adversarial-Training-Demo](https://github.com/congduytran12/Adversarial-Training-Demo) ([live](https://huggingface.co/spaces/congduytran12/adversarial-training-demo)): a Gradio demo of adversarial training; a standard model falls to 0% accuracy under APGD at eps 8/255, robust models keep 73.5-77% under the worst of three attacks (200 CIFAR-10 images)
  
 ## Tech stack
  
