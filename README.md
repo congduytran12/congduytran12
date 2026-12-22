@@ -2,7 +2,7 @@
 
 # Hi, I'm Duy 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Data+Analyst+%40+FPT+Information+System;Data+Science+%26+AI+student+%40+HUST;Turning+data+and+models+into+working+apps" alt="Data Analyst at FPT Information System, Data Science and AI student at HUST" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Data+Analyst+%40+FPT+Information+System;Data+Science+%26+AI+student+%40+HUST;Turning+data+and+models+into+working+apps" alt="Data Analyst at FPT Information System, Data Science and AI Bachelor at HUST" />
 
 [![Email](https://img.shields.io/badge/Email-congduytran12%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:congduytran12@gmail.com)
 ![Location](https://img.shields.io/badge/Hanoi-Vietnam-2F80ED?style=flat-square&logo=googlemaps&logoColor=white)
