@@ -11,7 +11,7 @@
 
 ## About me
 
-- 🎓 Studying **Data Science & Artificial Intelligence** at Hanoi University of Science and Technology
+- 🎓 Studied **Data Science & Artificial Intelligence** at Hanoi University of Science and Technology
 - 📊 Working as a **Data Analyst** at FPT Information System, building reports and dashboards with SQL and Oracle Analytics Server
 - 🤖 Interested in **machine learning, deep learning and LLM applications**
 
